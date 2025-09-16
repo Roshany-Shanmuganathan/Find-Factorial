@@ -19,4 +19,4 @@ calForm.addEventListener("submit",factorial =>{
         outPut.innerText = `${input}=${result}`
         outPut.classList.add("success")
       }
-});
+}); 
